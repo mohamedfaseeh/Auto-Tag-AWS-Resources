@@ -179,8 +179,10 @@ This rule triggers the Lambda for many resource-creation API calls. The Lambda t
   2. After creation, open the bucket’s **Properties** → **Tags** or the S3 **Tags** tab; `CreatedBy` should be present.
 
 ---
-![image alt](https://github.com/mohamedfaseeh/Superops-Img/blob/ff87f04ca2a2848a8d1f0fea34978b1f3dbdd97f/EC2tag.png)
-![image alt](https://github.com/mohamedfaseeh/Superops-Img/blob/ff87f04ca2a2848a8d1f0fea34978b1f3dbdd97f/S3tag.png)
+<img width="1365" height="727" alt="image" src="https://github.com/user-attachments/assets/337a2fae-0532-4ae0-a646-602dad8b76ec" />
+
+<img width="1365" height="727" alt="image" src="https://github.com/user-attachments/assets/d0b6f040-0fed-469a-975f-b3b80b19305f" />
+
 
 ---
 **What I Liked About My Solution**
